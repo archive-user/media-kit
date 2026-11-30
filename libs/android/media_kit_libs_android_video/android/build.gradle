@@ -58,10 +58,10 @@ task downloadDependencies(type: Exec) {
 
         // Download all *.jar dependencies & verify their SHA-256 checksums.
         def filesToDownload = [
-            ["url": "https://github.com/archive-user/libmpv-android-video-build/releases/download/1.0.9/default-arm64-v8a.jar", "sha256": "5e24a80e15ab3fea34a9062beafe1148abd8b59b26b0924b584ae14abd16c262", "destination": file("$buildDir/1.0.9/default-arm64-v8a.jar")],
-            ["url": "https://github.com/archive-user/libmpv-android-video-build/releases/download/1.0.9/default-armeabi-v7a.jar", "sha256": "e0fd013f8b9729bbe491550d96ffea3fed5f48af64a46f3867d71db74e30d017", "destination": file("$buildDir/1.0.9/default-armeabi-v7a.jar")],
-            ["url": "https://github.com/archive-user/libmpv-android-video-build/releases/download/1.0.9/default-x86_64.jar", "sha256": "9586fd8a9be10ee8ebf600eaef3afe2202cfee3a2816b42f5347c0f2466aca08", "destination": file("$buildDir/1.0.9/default-x86_64.jar")],
-            ["url": "https://github.com/archive-user/libmpv-android-video-build/releases/download/1.0.9/default-x86.jar", "sha256": "260315f253431fbef78c6ac732dffd77a0807b56c4c87fea574b27093b4e3efa", "destination": file("$buildDir/1.0.9/default-x86.jar")]
+            ["url": "https://github.com/archive-user/libmpv-android-video-build/releases/download/1.1.0/default-arm64-v8a.jar", "sha256": "8d57154aa2ae3138bda1808adf9aeb71bb3ea5f2a8c86a40d1575fb4503b7104", "destination": file("$buildDir/1.1.0/default-arm64-v8a.jar")],
+            ["url": "https://github.com/archive-user/libmpv-android-video-build/releases/download/1.1.0/default-armeabi-v7a.jar", "sha256": "af78133c27726a00067a8860838866b15176e00e13795c2343adb88d83ab9121", "destination": file("$buildDir/1.1.0/default-armeabi-v7a.jar")],
+            ["url": "https://github.com/archive-user/libmpv-android-video-build/releases/download/1.1.0/default-x86_64.jar", "sha256": "1f15a507e49c72f2cfa7fdc9e8ae958d1b1de223ea19fb4b781089d55b1f2d73", "destination": file("$buildDir/1.1.0/default-x86_64.jar")],
+            ["url": "https://github.com/archive-user/libmpv-android-video-build/releases/download/1.1.0/default-x86.jar", "sha256": "48593e5a5904b2e0ebbfb18202d9e3a20bd0a182bd76519bfe71459844f6115e", "destination": file("$buildDir/1.1.0/default-x86.jar")]
         ]
 
         filesToDownload.each { fileInfo ->
